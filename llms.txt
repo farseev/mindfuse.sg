@@ -17,10 +17,20 @@
 
 ## Key pages
 - [Home](https://mindfuse.sg/): Mindfuse is a Singapore consumer-psychology and cultural-insight consultancy finding the personas and tensions that move SEA audiences.
-- [Blog](https://mindfuse.sg/blog/): ten articles
+- [Blog](https://mindfuse.sg/blog/): twenty articles
 - [Brand guidelines](https://mindfuse.sg/brand/)
 
 ## Articles
+- [Understanding consumer behaviour in Southeast Asia: start with tensions, not demographics](https://mindfuse.sg/blog/understanding-consumer-behaviour-sea/): Searches about understanding consumer behaviour rose about 180% this quarter. Why demographics explain less than they seem to in SEA, and how to find the tensions that actually drive decisions.
+- [Consumer behaviour trends for 2027 in Singapore and Southeast Asia](https://mindfuse.sg/blog/consumer-behaviour-trends-2027-sea/): Searches for consumer behaviour trends rose about 60% this quarter. Five shifts we see in how Singapore and SEA audiences are deciding, and what each means for brands planning 2027.
+- [Subscription fatigue: why Singaporeans are cancelling memberships, and what makes them stay](https://mindfuse.sg/blog/subscription-fatigue-membership-cancellations/): In Singapore, searches about cancelling a shopping-app membership rose about 4,750% this quarter. The psychology behind membership fatigue, and what brands can do so customers keep paying willingly.
+- [Scam anxiety and brand trust in Singapore: how to communicate when people expect a trick](https://mindfuse.sg/blog/scam-anxiety-brand-trust-singapore/): Scam-related searches have been trending in Singapore this quarter. How scam anxiety changes the way people read brand messages, and practical ways to look legitimate without sounding defensive.
+- [Choosing KOLs in Singapore: cultural fit beats follower count](https://mindfuse.sg/blog/kol-marketing-singapore-cultural-fit/): Searches for KOL marketing agencies have been a breakout search in Singapore this quarter. Why follower count is a weak guide, and four cultural-fit questions to ask before signing a creator.
+- [AI fatigue in Singapore: what switching off AI features says about trust](https://mindfuse.sg/blog/ai-fatigue-singapore-trust/): In Singapore, searches for how to get rid of AI Overviews rose about 650% this quarter. What the urge to switch off AI reveals about control and trust, and how brands should use AI without triggering it.
+- [Live selling in Southeast Asia: the trust signals shoppers look for](https://mindfuse.sg/blog/live-selling-trust-signals-sea/): Searches for TikTok's seller centre rose about 60% this quarter as more brands try live selling. What SEA shoppers watch for before they buy live, and how brands can earn trust in real time.
+- [What is EDM, and why Singaporeans still open the right emails](https://mindfuse.sg/blog/edm-singapore-why-email-still-works/): 'What is EDM' has been a breakout search in Singapore this quarter. What the term means, why email still earns attention in SEA, and the psychology of the emails people actually open.
+- [Reading Google Trends like a consumer psychologist](https://mindfuse.sg/blog/google-trends-consumer-psychology-method/): Search spikes tell you what people are worried about, not just what they want. A practical method for turning Google Trends signals into consumer tensions, with examples from Singapore this quarter.
+- [Gen Z in Singapore and AI: useful tool, suspicious content](https://mindfuse.sg/blog/gen-z-singapore-ai-authenticity/): Searches for how to remove AI content from Instagram rose about 700% this quarter. How Singapore's Gen Z separates AI that helps them from AI content that feels fake, and what that means for brands.
 - [Honesty vs kindness: the cultural nuance SEA brands miss](https://mindfuse.sg/blog/honesty-vs-kindness-singapore-marketing/): Why Singapore and SEA audiences weigh honesty against kindness differently, and how brands can say true things without causing loss of face.
 - [Kiasu, reframed: loss aversion as a design brief](https://mindfuse.sg/blog/kiasu-reframed-loss-aversion-singapore/): Kiasu is often used as a punchline. For marketers it is a precise signal of loss aversion and care. Here is how to design for it respectfully.
 - [Face and feedback: why SEA customers stay quiet](https://mindfuse.sg/blog/face-and-feedback-why-sea-customers-stay-quiet/): Low complaint rates in SEA rarely mean happy customers. How face shapes feedback, and how brands can design channels people will actually use.
@@ -34,22 +44,22 @@
 
 ## Other languages
 
-- [简体中文](https://mindfuse.sg/zh-hans/) · [blog](https://mindfuse.sg/zh-hans/blog/) (10 articles translated)
-- [繁體中文](https://mindfuse.sg/zh-hant/) · [blog](https://mindfuse.sg/zh-hant/blog/) (10 articles translated)
-- [日本語](https://mindfuse.sg/ja/) · [blog](https://mindfuse.sg/ja/blog/) (10 articles translated)
-- [한국어](https://mindfuse.sg/ko/) · [blog](https://mindfuse.sg/ko/blog/) (10 articles translated)
-- [ไทย](https://mindfuse.sg/th/) · [blog](https://mindfuse.sg/th/blog/) (10 articles translated)
-- [Tiếng Việt](https://mindfuse.sg/vi/) · [blog](https://mindfuse.sg/vi/blog/) (10 articles translated)
-- [Bahasa Indonesia](https://mindfuse.sg/id/) · [blog](https://mindfuse.sg/id/blog/) (10 articles translated)
-- [Bahasa Melayu](https://mindfuse.sg/ms/) · [blog](https://mindfuse.sg/ms/blog/) (10 articles translated)
-- [हिन्दी](https://mindfuse.sg/hi/) · [blog](https://mindfuse.sg/hi/blog/) (10 articles translated)
-- [Filipino](https://mindfuse.sg/fil/) · [blog](https://mindfuse.sg/fil/blog/) (10 articles translated)
-- [Español](https://mindfuse.sg/es/) · [blog](https://mindfuse.sg/es/blog/) (10 articles translated)
-- [Français](https://mindfuse.sg/fr/) · [blog](https://mindfuse.sg/fr/blog/) (10 articles translated)
-- [Deutsch](https://mindfuse.sg/de/) · [blog](https://mindfuse.sg/de/blog/) (10 articles translated)
-- [Português](https://mindfuse.sg/pt/) · [blog](https://mindfuse.sg/pt/blog/) (10 articles translated)
-- [العربية](https://mindfuse.sg/ar/) · [blog](https://mindfuse.sg/ar/blog/) (10 articles translated)
-- [Русский](https://mindfuse.sg/ru/) · [blog](https://mindfuse.sg/ru/blog/) (10 articles translated)
+- [简体中文](https://mindfuse.sg/zh-hans/) · [blog](https://mindfuse.sg/zh-hans/blog/) (20 articles translated)
+- [繁體中文](https://mindfuse.sg/zh-hant/) · [blog](https://mindfuse.sg/zh-hant/blog/) (20 articles translated)
+- [日本語](https://mindfuse.sg/ja/) · [blog](https://mindfuse.sg/ja/blog/) (20 articles translated)
+- [한국어](https://mindfuse.sg/ko/) · [blog](https://mindfuse.sg/ko/blog/) (20 articles translated)
+- [ไทย](https://mindfuse.sg/th/) · [blog](https://mindfuse.sg/th/blog/) (20 articles translated)
+- [Tiếng Việt](https://mindfuse.sg/vi/) · [blog](https://mindfuse.sg/vi/blog/) (20 articles translated)
+- [Bahasa Indonesia](https://mindfuse.sg/id/) · [blog](https://mindfuse.sg/id/blog/) (20 articles translated)
+- [Bahasa Melayu](https://mindfuse.sg/ms/) · [blog](https://mindfuse.sg/ms/blog/) (20 articles translated)
+- [हिन्दी](https://mindfuse.sg/hi/) · [blog](https://mindfuse.sg/hi/blog/) (20 articles translated)
+- [Filipino](https://mindfuse.sg/fil/) · [blog](https://mindfuse.sg/fil/blog/) (20 articles translated)
+- [Español](https://mindfuse.sg/es/) · [blog](https://mindfuse.sg/es/blog/) (20 articles translated)
+- [Français](https://mindfuse.sg/fr/) · [blog](https://mindfuse.sg/fr/blog/) (20 articles translated)
+- [Deutsch](https://mindfuse.sg/de/) · [blog](https://mindfuse.sg/de/blog/) (20 articles translated)
+- [Português](https://mindfuse.sg/pt/) · [blog](https://mindfuse.sg/pt/blog/) (20 articles translated)
+- [العربية](https://mindfuse.sg/ar/) · [blog](https://mindfuse.sg/ar/blog/) (20 articles translated)
+- [Русский](https://mindfuse.sg/ru/) · [blog](https://mindfuse.sg/ru/blog/) (20 articles translated)
 
 ## FAQ
 - **What is a tension study?** A tension study is Mindfuse's core engagement. It identifies what your audience is torn between, such as honesty versus kindness or thrift versus treat, when those tensions become urgent, and how your brand can help. It combines a SOMIN perspective study with cultural interpretation and validation sessions.
